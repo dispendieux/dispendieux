@@ -1,0 +1,10 @@
+{
+  "owner": "dispendieux",
+  "repos": [
+    {"name": "secure-pipeline", "label": "Chaîne CI DevSecOps"},
+    {"name": "vuln-lab", "label": "Appli vulnérable + tri"},
+    {"name": "portfolio-site", "label": "Site en production"},
+    {"name": "infra-vps", "label": "VPS durci en code"},
+    {"name": "homelab-soc", "label": "Proxmox · Wazuh · VPN"}
+  ]
+}

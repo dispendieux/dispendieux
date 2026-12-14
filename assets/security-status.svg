@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368" role="img" aria-label="État de sécurité de mes dépôts">
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="e" x1="0" x2="1"><stop offset="0" stop-color="#ff2bd6"/><stop offset="0.5" stop-color="#00e5ff"/><stop offset="1" stop-color="#00ff9c"/></linearGradient></defs>
+<rect x="1" y="1" width="858" height="366" rx="12" fill="#03050a" stroke="url(#e)" stroke-width="1.5"/>
+<g font-family="monospace">
+<text x="28" y="40" font-size="17" font-weight="700" fill="#eefff8">SECURITY POSTURE <tspan fill="#00ff9c">// LIVE</tspan></text>
+<circle cx="826" cy="34" r="5" fill="#00ff9c" filter="url(#g)"><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="28" y="74" font-size="11" letter-spacing="1.5" fill="#5b6b8c">DÉPÔT</text>
+<text x="330" y="74" font-size="11" letter-spacing="1.5" fill="#5b6b8c">PIPELINE</text>
+<text x="470" y="74" font-size="11" letter-spacing="1.5" fill="#5b6b8c">OPENSSF SCORECARD</text>
+<text x="832" y="74" text-anchor="end" font-size="11" letter-spacing="1.5" fill="#5b6b8c">DERNIER PUSH</text>
+<line x1="28" y1="88" x2="832" y2="88" stroke="#1c2540"/>
+<text x="28" y="110" font-size="14" font-weight="700" fill="#00e5ff">secure-pipeline</text>
+<text x="28" y="125" font-size="10.5" fill="#5b6b8c">Chaîne CI DevSecOps</text>
+<text x="330" y="114" font-size="12" fill="#5b6b8c">◌ à venir</text>
+<rect x="470" y="104" width="240" height="8" rx="4" fill="#111a2e"/>
+<text x="832" y="114" text-anchor="end" font-size="12" fill="#5b6b8c">—</text>
+<line x1="28" y1="132" x2="832" y2="132" stroke="#1c2540"/>
+<text x="28" y="154" font-size="14" font-weight="700" fill="#00e5ff">vuln-lab</text>
+<text x="28" y="169" font-size="10.5" fill="#5b6b8c">Appli vulnérable + tri</text>
+<text x="330" y="158" font-size="12" fill="#5b6b8c">◌ à venir</text>
+<rect x="470" y="148" width="240" height="8" rx="4" fill="#111a2e"/>
+<text x="832" y="158" text-anchor="end" font-size="12" fill="#5b6b8c">—</text>
+<line x1="28" y1="176" x2="832" y2="176" stroke="#1c2540"/>
+<text x="28" y="198" font-size="14" font-weight="700" fill="#00e5ff">portfolio-site</text>
+<text x="28" y="213" font-size="10.5" fill="#5b6b8c">Site en production</text>
+<text x="330" y="202" font-size="12" fill="#5b6b8c">◌ à venir</text>
+<rect x="470" y="192" width="240" height="8" rx="4" fill="#111a2e"/>
+<text x="832" y="202" text-anchor="end" font-size="12" fill="#5b6b8c">—</text>
+<line x1="28" y1="220" x2="832" y2="220" stroke="#1c2540"/>
+<text x="28" y="242" font-size="14" font-weight="700" fill="#00e5ff">infra-vps</text>
+<text x="28" y="257" font-size="10.5" fill="#5b6b8c">VPS durci en code</text>
+<text x="330" y="246" font-size="12" fill="#5b6b8c">◌ à venir</text>
+<rect x="470" y="236" width="240" height="8" rx="4" fill="#111a2e"/>
+<text x="832" y="246" text-anchor="end" font-size="12" fill="#5b6b8c">—</text>
+<line x1="28" y1="264" x2="832" y2="264" stroke="#1c2540"/>
+<text x="28" y="286" font-size="14" font-weight="700" fill="#00e5ff">homelab-soc</text>
+<text x="28" y="301" font-size="10.5" fill="#5b6b8c">Proxmox · Wazuh · VPN</text>
+<text x="330" y="290" font-size="12" fill="#5b6b8c">◌ à venir</text>
+<rect x="470" y="280" width="240" height="8" rx="4" fill="#111a2e"/>
+<text x="832" y="290" text-anchor="end" font-size="12" fill="#5b6b8c">—</text>
+<text x="28" y="346" font-size="10.5" fill="#5b6b8c">généré le 2026-12-14 03:31 UTC par une GitHub Action · actions épinglées par SHA · zéro dépendance</text>
+</g></svg>

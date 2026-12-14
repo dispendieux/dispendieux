@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Yusei au poste : pipeline DevSecOps, carte des menaces Wazuh et radar ZAP" width="100%"/>
+<img src="assets/banner.svg" alt="Yusei — DevSecOps et Blue Team, du commit au SOC" width="100%"/>
 
 </div>
 
@@ -15,6 +15,10 @@ option Cybersécurité
 yusei@soc:~$ cat mission.txt
 J'intègre la sécurité à chaque étape : du commit au SOC.
 ```
+
+<p align="center">
+  <img src="assets/hero.svg" alt="Yusei au poste : pipeline DevSecOps, carte des menaces Wazuh et radar ZAP" width="100%"/>
+</p>
 
 <p align="center">
   <img src="assets/cert-ceh.svg" alt="CEH certifié" height="44"/>
@@ -36,6 +40,10 @@ J'intègre la sécurité à chaque étape : du commit au SOC.
 
 `Gitleaks` `Semgrep` `Trivy` `Syft` `cosign` `OPA/Conftest` `OWASP ZAP` `GitHub Actions` `Docker` `Caddy` `Ansible` `Proxmox` `Wazuh` `Linux`
 
-<!-- SECURITY-STATUS:START -->
-<!-- Panneau d'état de sécurité généré chaque jour par une GitHub Action (à venir) -->
-<!-- SECURITY-STATUS:END -->
+## `> cat /var/log/security-posture`
+
+<p align="center">
+  <img src="assets/security-status.svg" alt="État de sécurité de mes dépôts, régénéré chaque jour par une GitHub Action" width="100%"/>
+</p>
+
+<sub>Panneau régénéré chaque jour par <a href=".github/workflows/security-status.yml">une GitHub Action</a> maison : Python sans dépendance, actions épinglées par SHA de commit, permissions minimales.</sub>
