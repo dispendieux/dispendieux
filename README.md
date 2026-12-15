@@ -30,11 +30,12 @@ J'intègre la sécurité à chaque étape : du commit au SOC.
 
 | Projet | Ce qu'il prouve | État |
 | --- | --- | --- |
-| **secure-pipeline** | Chaîne CI réutilisable : Gitleaks, Semgrep, Trivy, SBOM, signature cosign, politiques OPA | 🛠️ en construction |
-| **vuln-lab** | Appli volontairement vulnérable : pipeline rouge → vert et tri documenté des findings | 🛠️ en construction |
-| **portfolio-site** | Mon site, déployé seulement si tous les scans passent, testé par OWASP ZAP en ligne | 🛠️ en construction |
-| **infra-vps** | VPS durci en code : Ansible, Caddy, Docker, supervision | 🛠️ en construction |
-| **homelab-soc** | Cluster Proxmox, SOC Wazuh, VPN : détection et scénarios MITRE ATT&CK | 🛠️ en construction |
+| **[secure-pipeline](https://github.com/dispendieux/secure-pipeline)** | Chaîne CI réutilisable : Gitleaks, Semgrep, Trivy vérifié par signature, politiques OPA/Rego testées | 🟢 en ligne |
+| **[vuln-lab](https://github.com/dispendieux/vuln-lab)** | Appli volontairement vulnérable : pipeline rouge → vert, 22 alertes triées (9 réelles, 1 faux positif, IDOR raté par les outils) | 🟢 en ligne |
+| **[portfolio-site](https://github.com/dispendieux/portfolio-site)** | [pf2xgzlj.com](https://pf2xgzlj.com) : image signée (Sigstore) + SBOM attesté, vérifiée par le serveur avant déploiement, attaquée par OWASP ZAP | 🟢 en ligne |
+| **[infra-vps](https://github.com/dispendieux/infra-vps)** | VPS durci en Ansible, testé et attaqué en CI, surveillé par mon SOC via un tunnel WireGuard dédié | 🟢 en ligne |
+| **homelab-soc** | Proxmox, réseaux segmentés, SIEM Wazuh qui surveille la production ; scénarios MITRE ATT&CK en cours | 🛠️ en cours |
+| **vpn-lab** | Mon VPN : WireGuard + kill switch, administration via Tor uniquement, DNS filtrant, mode camouflé | 🟢 en service |
 
 ## `> cat stack.txt`
 
