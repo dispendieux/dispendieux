@@ -4,7 +4,7 @@
 Stdlib uniquement (aucune dépendance à installer, donc aucune dépendance
 à compromettre). Données lues : dernier run CI de la branche par défaut
 (API GitHub) et score OpenSSF Scorecard (api.securityscorecards.dev).
-Un dépôt privé ou inexistant est affiché « à venir ».
+Un projet sans code public est affiché « hors GitHub ».
 """
 import datetime as dt
 import json
@@ -34,12 +34,14 @@ def get(url, auth=False):
         return None
 
 
-def repo_status(owner, name):
+def repo_status(owner, name, external=False):
+    if external:
+        return {"state": "soon"}
     info = get(f"https://api.github.com/repos/{owner}/{name}", auth=True)
     if not info or info.get("private"):
         return {"state": "soon"}
     branch = info.get("default_branch", "main")
-    runs = get(f"https://api.github.com/repos/{owner}/{name}/actions/runs?branch={branch}&per_page=1", auth=True) or {}
+    runs = get(f"https://api.github.com/repos/{owner}/{name}/actions/runs?branch={branch}&status=completed&per_page=1", auth=True) or {}
     run = (runs.get("workflow_runs") or [None])[0]
     if run is None:
         ci = ("aucun run", MUTED)
@@ -75,7 +77,7 @@ def render(rows):
         s.append(f'<text x="28" y="{y+18}" font-size="14" font-weight="700" fill="{C}">{escape(repo["name"])}</text>')
         s.append(f'<text x="28" y="{y+33}" font-size="10.5" fill="{MUTED}">{escape(repo["label"])}</text>')
         if st["state"] == "soon":
-            s.append(f'<text x="330" y="{y+22}" font-size="12" fill="{MUTED}">◌ à venir</text>')
+            s.append(f'<text x="330" y="{y+22}" font-size="12" fill="{MUTED}">◌ hors GitHub</text>')
             s.append(f'<rect x="470" y="{y+12}" width="240" height="8" rx="4" fill="#111a2e"/>')
             s.append(f'<text x="{w-28}" y="{y+22}" text-anchor="end" font-size="12" fill="{MUTED}">—</text>')
             continue
@@ -97,7 +99,7 @@ def render(rows):
 
 
 def main():
-    rows = [(r, repo_status(CFG["owner"], r["name"])) for r in CFG["repos"]]
+    rows = [(r, repo_status(CFG["owner"], r["name"], r.get("external", False))) for r in CFG["repos"]]
     OUT.write_text(render(rows), encoding="utf-8")
 
 
